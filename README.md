@@ -1,1 +1,2 @@
 # TYBCA
+WE ARE LEARNING Git and GitHub
